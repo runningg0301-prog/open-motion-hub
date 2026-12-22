@@ -6,6 +6,28 @@
 
 [下载浏览器与索引](https://github.com/runningg0301-prog/open-motion-hub/archive/refs/heads/main.zip)　·　[按来源下载动作包](docs/downloads.md)　·　[完整索引 CSV](动作索引.csv)　·　[署名和许可](#来源与使用)
 
+## 把仓库链接发给 AI
+
+复制下面一句话给能访问网络并运行本机程序的 AI。把“拾取箱子”换成想要的动作即可。
+
+> https://github.com/runningg0301-prog/open-motion-hub 请使用仓库里的 Motion Hub Skill，找一个拾取箱子的全身动作，下载并导入新的 Blender 工程，验证后把文件给我。
+
+如果前文已经说明动作，只发仓库链接也可以。没有描述时，AI 需要先问你想找什么动作。只有聊天权限的 AI 无法直接操作你的 Blender。导入会创建独立骨架，绑定到已有角色还需重定向。
+
+**For AI agents** · Read the [Motion Hub Skill](skills/motion-hub/SKILL.md) ([raw instructions](https://raw.githubusercontent.com/runningg0301-prog/open-motion-hub/main/skills/motion-hub/SKILL.md)). Use the [small standalone ZIP](https://github.com/runningg0301-prog/open-motion-hub/releases/download/motion-hub-skill-v1.0.0/motion-hub.zip) or the bundled `skills/motion-hub` folder. Search by the user's action, fetch only the selected files, and verify the Blender output when requested.
+
+### 直接运行或安装 Skill
+
+[下载 Motion Hub Skill](https://github.com/runningg0301-prog/open-motion-hub/releases/download/motion-hub-skill-v1.0.0/motion-hub.zip) 含 11,273 项离线索引。解压后可把完整的 `motion-hub` 文件夹放到支持 SKILL.md 的客户端技能目录，也可以在文件夹内直接运行下面的命令。需要 Python 3.10+ 和 curl，导入时还需本机 Blender。Windows 可以把 `python3` 换成 `py -3`。
+
+```sh
+python3 scripts/motion.py search "拾取箱子"
+python3 scripts/motion.py import A-599b93708b --out pickup.blend
+python3 scripts/motion.py import HH01_001 --pair --out handoff.blend
+```
+
+仓库根目录下的脚本路径为 `skills/motion-hub/scripts/motion.py`。支持 `fetch` 仅下载、`--project` 读取已有工程、`--out` 另存新文件。默认在后台生成并重开验证，不覆盖原文件。直接导入已打开的场景需要 AI 具备本机 Blender 控制权限。动作文件和署名清单默认保存在当前目录的 `motion-hub-files` 下。
+
 ![在浏览器中预览搬箱上架，使用 HOLD 的人体骨架和箱子轨迹](docs/preview.jpg)
 
 ## 第一次使用

@@ -24,3 +24,8 @@ __pycache__/
 .env
 .venv/
 node_modules/
+
+/motion-hub-files/
+/skills/motion-hub/motion-hub-files/
+/skills/motion-hub/*.blend
+/*.blend

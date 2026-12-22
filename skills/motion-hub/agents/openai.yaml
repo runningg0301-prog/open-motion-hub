@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion Hub"
+  short_description: "按中文或英文检索人物动捕，下载校验并导入 Blender 工程"
+  default_prompt: "使用 $motion-hub 搜索一个拾取箱子的全身动作，下载并导入新的 Blender 工程。"
