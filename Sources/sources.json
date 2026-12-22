@@ -1,0 +1,38 @@
+{
+  "UAL": {
+    "id": "opengameart:universal-animation-library_495c8a",
+    "authors": [
+      "quaternius"
+    ],
+    "title": "Universal Animation Library",
+    "licence": "CC0-1.0",
+    "credit": "Universal Animation Library by quaternius on OpenGameArt (CC0-1.0)",
+    "url": "https://opengameart.org/content/universal-animation-library",
+    "file": "https://opengameart.org/sites/default/files/universal_animation_librarystandard.zip",
+    "sha256": "1b7bf67866360665426bb99e4c71bd619f19b408453c24e30f0c3071601eee5c"
+  },
+  "KAY": {
+    "id": "opengameart:kaykit-character-animations_ae054a",
+    "authors": [
+      "Kay Lousberg"
+    ],
+    "title": "KayKit: Character Animations",
+    "licence": "CC0-1.0",
+    "credit": "KayKit: Character Animations by Kay Lousberg on OpenGameArt (CC0-1.0)",
+    "url": "https://opengameart.org/content/kaykit-character-animations",
+    "file": "https://opengameart.org/sites/default/files/kaykit_character_animations_1.2.zip",
+    "sha256": "9d91991cbb8631523418b547900e590c48d9ba24b866b147e2e0b69ee0538f1c"
+  },
+  "Rogue": {
+    "id": "kaykit:character-pack-adventures/Rogue",
+    "authors": [
+      "Kay Lousberg"
+    ],
+    "title": "Rogue",
+    "licence": "CC0-1.0",
+    "credit": "KayKit Character Pack Adventures by Kay Lousberg (kaylousberg.com), CC0",
+    "url": "https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0",
+    "file": "https://raw.githubusercontent.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/672074b73ba276876a19e8816ecdc5241817ab47/addons/kaykit_character_pack_adventures/Characters/gltf/Rogue.glb",
+    "sha256": "e825437cd4d2ee9c1960b517a74a69101e33eb409ae7fa8cedc7134a998fbb7d"
+  }
+}
